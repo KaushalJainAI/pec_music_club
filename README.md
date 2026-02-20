@@ -9,7 +9,9 @@ Music Club is designed for scalability and visual excellence. It features a stru
 ## 📂 Key Folders
 
 - **[Documentation](./documentation/)**: Contains guides and technical details about the project.
-  - See [Project Structure for Beginners](./documentation/project-structure.md) to understand how the code is organized.
+  - [Project Structure for Beginners](./documentation/project-structure.md)
+  - [Development Style Guide](./documentation/style.md)
+  - [Project Roadmap & Checklist](./documentation/checklist.md)
 - **[Instructions](./instructions.md)**: **CRITICAL** Git workflow and contribution rules for all team members.
 - **[Discussion](./discussion/)**: A dedicated space for team notes, creative ideas, and meeting summaries.
 

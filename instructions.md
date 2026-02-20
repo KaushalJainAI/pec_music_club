@@ -2,12 +2,22 @@
 
 To maintain a stable and professional codebase, all contributors must follow these rules strictly.
 
-## 🛑 Critical Git Rules
+### 🛑 Critical Git Rules
 
 1.  **Never commit directly to `main` or `develop`**:
     *   These branches are protected.
     *   Direct commits to these branches will be rejected.
-2.  **Branch Ownership**:
+2.  **The Golden Rule: Documentation-First**:
+    *   **Always update the `README.md` and relevant documentation files for EACH commit.**
+    *   No feature is considered "complete" until its documentation is updated.
+3.  **Regular Commits**:
+    *   Commit your changes frequently during development.
+    *   Do not wait to bundle large sets of changes into a single massive commit.
+4.  **Comprehensive Commit Messages**:
+    *   Each commit must have a clear, summary-level message.
+    *   Describe *what* changed and *why*.
+    *   *Example:* `feat(navbar): add search functionality and update mobile layout`
+5.  **Branch Ownership**:
     *   Only **Kaushal Jain** (@KaushalJainAI) is authorized to commit to the `develop` branch.
     *   Only code that has been tested and is ready for production will be moved from `develop` to `main`.
 

@@ -6,7 +6,10 @@ Welcome to the **Music Club** project! If you are new to React, this guide will 
 
 - **`src/`**: This is where all the "source code" for the website lives. Almost all your work will happen here.
 - **`public/`**: Contains static files like the website icon (`favicon.ico`) that don't change.
-- **`documentation/`**: You are here! This folder contains guides and documentation for the project.
+- **`documentation/`**: This folder contains guides and documentation for the project.
+  - `project-structure.md`: This file.
+  - `style.md`: Explains our development philosophy.
+  - `checklist.md`: Tracks what we have done and what is next.
 - **`discussion/`**: A place for team notes, ideas, and meeting summaries.
 - **`node_modules/`**: Contains all the external "libraries" (helpers) that the project needs to run. You don't need to touch this!
 
